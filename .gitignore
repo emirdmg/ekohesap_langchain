@@ -1,0 +1,26 @@
+# Ortam ve Şifre Dosyaları
+.env
+
+# Sanal Ortam
+.venv/
+venv/
+
+# Python Ön Bellek
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Veritabanı Dosyaları
+*.db
+*.sqlite3
+
+# Ekohesap Proje Dosyaları
+*.xlsx
+*.csv
+bekleyen_veri_*.json
+temp/
+
+# İşletim Sistemi ve IDE Dosyaları
+.DS_Store
+.vscode/
+.idea/
